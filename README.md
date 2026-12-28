@@ -1,6 +1,7 @@
 # Hồng Phúc Academy
 
-Một sản phẩm của [Hồng Phúc Software](https://hongphucsoftware.com). Repo: `study-lab`.
+Một sản phẩm của [Hồng Phúc Software](https://hongphucsoftware.com). Repo: `hongphucacademy` (tên cũ: `study-lab`).
+Trang web: https://0xmystery.github.io/hongphucacademy/
 
 Học viện trực tuyến: chuyên đề chuyên sâu và luyện thi học sinh giỏi các môn Tin học, Hóa học, Vật lý, Toán, Kinh tế, Vũ trụ học.
 Trang tĩnh HTML/CSS/JS, không cần build, chạy thẳng trên GitHub Pages.
@@ -10,8 +11,9 @@ Trang tĩnh HTML/CSS/JS, không cần build, chạy thẳng trên GitHub Pages.
 ```
 index.html              Trang chủ: tự liệt kê các môn từ data/catalog.js
 data/catalog.js         Danh mục môn và bài, nguồn duy nhất cho menu
+data/questions.js       Câu hỏi nhanh ở trang chủ
 assets/style.css        Giao diện chung
-assets/app.js           Thanh điều hướng, checklist, tiến độ, bài trước/sau
+assets/app.js           Thanh trên cùng, tìm bài, mục lục, tiến độ, bài trước/sau
 templates/lesson.html   Mẫu để tạo bài mới
 tin-hoc/                Môn Tin học: index.html + mỗi bài một file
 hoa-hoc/                Môn Hóa học
@@ -55,3 +57,18 @@ Lời giải ẩn/hiện: bọc trong `<details class="solution"><summary>Xem h�
 
 Sau khi sửa `assets/style.css`, `assets/app.js` hay `data/catalog.js`, đổi số `?v=...` trong các file `.html` để trình duyệt tải bản mới.
 Phương trình hoá học có điều kiện trên mũi tên: dùng `\ce{...}` (mhchem), ví dụ `$$\ce{Fe2O3 + 4K2O + 1/2O2 ->[450\,^{\circ}C] 2K4FeO4}\tag{5.1}$$`.
+
+## Nhận diện thương hiệu
+
+Ý tưởng: cuốn sách mở trong logo. Màu và font khai báo ở đầu `assets/style.css`.
+
+| Vai trò | Màu |
+|---|---|
+| Bìa sách, màu chính | `#4338ca` |
+| Trang trái | `#0f766e` |
+| Trang phải, viền focus | `#ffb52e` |
+| Chữ | `#131a3a` |
+
+Tiêu đề dùng Lexend, nội dung dùng Be Vietnam Pro (lưu sẵn trong `assets/fonts`, giấy phép OFL). Mỗi môn có màu riêng, đặt ở `color` trong `data/catalog.js`.
+
+Đổi tên miền hoặc tên repo: sửa địa chỉ trong thẻ `canonical`/`og:*` của các trang, `sitemap.xml` và `404.html`.

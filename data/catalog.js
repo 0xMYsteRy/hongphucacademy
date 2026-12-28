@@ -2,7 +2,8 @@
 // (xem README.md). "status: soon" = môn chưa có bài, hiện thẻ "Sắp có".
 window.CATALOG = {
   title: "Hồng Phúc Academy",
-  tagline: "Học viện trực tuyến với các chuyên đề chuyên sâu và luyện thi học sinh giỏi. Mỗi chuyên đề có lý thuyết, bài tập và theo dõi tiến độ.",
+  headline: "Mở sách ra, làm bài luôn.",
+  tagline: "Chuyên đề Tin học, Hóa học và FDE bằng tiếng Việt, có bài tập, lời giải và tiến độ tự lưu.",
   logo: "assets/icons/academy-logo.webp",
   mark: "assets/icons/academy-mark.png",
   owner: { name: "Hồng Phúc Software", url: "https://hongphucsoftware.com" },
