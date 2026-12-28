@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chẩn đoán khách hàng</title>
+<link rel="icon" type="image/png" href="../assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=20261228a">
+</head>
+<body data-root=".." data-page="lesson" data-domain="fde" data-lesson="chan-doan">
+<main>
+  <section id="lesson-head"></section>
+  <article>
+    <h2>Quy tắc: mỗi kết luận cần một câu làm chứng</h2>
+    <p>Khi nghe khách kể, rất dễ thấy khoảng trống nào cũng “có vẻ đúng”. Với từng khoảng trống, hãy tìm <b>một câu khách đã nói</b> làm bằng chứng:</p>
+    <table>
+      <tr><th>Tình trạng</th><th>Kết luận</th></tr>
+      <tr><td>Có câu nói thẳng dấu hiệu đó</td><td><b>Có</b> khoảng trống này</td></tr>
+      <tr><td>Chỉ có gợi ý, phải suy ra thêm</td><td><b>Chưa đủ</b>, ghi lại để hỏi tiếp</td></tr>
+      <tr><td>Khách không nhắc gì</td><td><b>Không có bằng chứng</b>, đừng gán cho khách</td></tr>
+    </table>
+
+    <h2>Làm mẫu một ca</h2>
+    <div class="callout"><strong>Khách nói</strong>“Bên tôi mua bản quyền cho 500 kỹ sư. Pháp chế bắt mọi dự án, kể cả môi trường thử nghiệm, đi qua cùng một quy trình duyệt 6 tuần. Nhiều bạn đang tự dùng công cụ miễn phí ở nhà. Còn nhật ký thì chưa ai xem được.”</div>
+    <table>
+      <tr><th>Khoảng trống</th><th>Kết luận</th><th>Vì sao</th></tr>
+      <tr><td>Mức chấp nhận rủi ro</td><td><b>Có</b></td><td>Thử nghiệm bị kiểm soát như hệ thống thật, và kỹ sư đã đi đường vòng</td></tr>
+      <tr><td>Quản trị và kiểm soát</td><td><b>Có</b></td><td>Không lấy được nhật ký nghĩa là kiểm soát chưa chạy thật</td></tr>
+      <tr><td>Chiến lược chưa rõ</td><td>Chưa đủ</td><td>500 bản quyền gợi ý triển khai đại trà, nhưng khách chưa nói về quy trình ưu tiên</td></tr>
+      <tr><td>Đo lường</td><td>Không có bằng chứng</td><td>Khách không nhắc tới kết quả</td></tr>
+      <tr><td>Thay đổi cách vận hành</td><td>Không có bằng chứng</td><td>Khách không nói việc dồn sang khâu khác</td></tr>
+    </table>
+
+    <h2>Luyện tập: 5 tình huống</h2>
+    <p>Chọn <b>tất cả</b> khoảng trống có bằng chứng trực tiếp trong lời khách. Các tình huống đều do học viện tự soạn.</p>
+    <div id="quiz" class="quiz"></div>
+    <noscript><p class="empty">Phần luyện tập cần bật JavaScript.</p></noscript>
+
+    <h2>Trước khi đề xuất giải pháp</h2>
+    <ul>
+      <li>Khách xin thêm công cụ: hỏi xem chỗ tắc nằm ở đâu, công cụ đó có gỡ đúng chỗ không.</li>
+      <li>Kết luận “chưa đủ”: biến nó thành câu hỏi cho buổi gặp sau.</li>
+      <li>Có nhiều khoảng trống: xử lý cái đang chặn những cái còn lại trước.</li>
+    </ul>
+    <p class="note">Biên soạn từ ghi chú học tập, viết lại bằng lời của học viện. Đây không phải tài liệu chính thức hay đề thi của bất kỳ hãng nào.</p>
+  </article>
+</main>
+<script src="../data/catalog.js?v=20261228a"></script>
+<script src="../assets/app.js?v=20261228a"></script>
+<script src="chan-doan.js?v=20261228a"></script>
+</body>
+</html>

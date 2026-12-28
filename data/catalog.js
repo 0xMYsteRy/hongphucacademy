@@ -52,6 +52,37 @@ window.CATALOG = {
         }
       ]
     },
+    {
+      id: "fde",
+      logo: "assets/icons/fde.webp",
+      name: "FDE",
+      icon: "🧭",
+      color: "#0f766e",
+      description: "Kỹ sư triển khai tại khách hàng: đưa AI vào công việc thật.",
+      lessons: [
+        {
+          id: "fde-la-gi",
+          title: "FDE là gì?",
+          summary: "Vai trò của Forward Deployed Engineer, cách hãng và đối tác chia việc, các bước của một dự án.",
+          level: "Nhập môn",
+          tags: ["Nghề nghiệp", "AI"]
+        },
+        {
+          id: "5-khoang-trong",
+          title: "5 khoảng trống khi khách hàng áp dụng AI",
+          summary: "Dấu hiệu, việc cần làm và câu nên hỏi cho từng khoảng trống.",
+          level: "Cơ bản",
+          tags: ["Tư vấn", "AI"]
+        },
+        {
+          id: "chan-doan",
+          title: "Chẩn đoán khách hàng",
+          summary: "Cách kết luận dựa trên bằng chứng, một ca làm mẫu và 5 tình huống luyện tập.",
+          level: "Trung bình",
+          tags: ["Tình huống", "Luyện tập"]
+        }
+      ]
+    },
     { id: "vat-ly", logo: "assets/icons/vat-ly.webp",  name: "Vật lý",  icon: "🧲", color: "#7c3aed", description: "Cơ, điện, quang, nhiệt.", status: "soon", lessons: [] },
     { id: "toan", logo: "assets/icons/toan.webp",    name: "Toán",    icon: "📐", color: "#d97706", description: "Đại số, hình học, giải tích, xác suất.", status: "soon", lessons: [] },
     { id: "kinh-te", logo: "assets/icons/kinh-te.webp", name: "Kinh tế", icon: "📈", color: "#dc2626", description: "Vi mô, vĩ mô, tài chính cơ bản.", status: "soon", lessons: [] },

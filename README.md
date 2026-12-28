@@ -15,6 +15,7 @@ assets/app.js           Thanh điều hướng, checklist, tiến độ, bài tr
 templates/lesson.html   Mẫu để tạo bài mới
 tin-hoc/                Môn Tin học: index.html + mỗi bài một file
 hoa-hoc/                Môn Hóa học
+fde/                    FDE (Forward Deployed Engineer): 3 bài, bài 3 có luyện tập trong chan-doan.js
 ```
 
 ## Thêm bài mới

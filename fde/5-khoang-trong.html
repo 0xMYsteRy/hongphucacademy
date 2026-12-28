@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 khoảng trống khi khách hàng áp dụng AI</title>
+<link rel="icon" type="image/png" href="../assets/icons/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css?v=20261228a">
+</head>
+<body data-root=".." data-page="lesson" data-domain="fde" data-lesson="5-khoang-trong">
+<main>
+  <section id="lesson-head"></section>
+  <article>
+    <h2>Vì sao dự án AI hay chững lại</h2>
+    <p>Phần lớn khách hàng không vướng vì công cụ kém. Họ vướng ở tổ chức xung quanh công cụ. Có năm khoảng trống hay gặp, và việc đầu tiên của FDE là nhận ra khách đang ở khoảng trống nào.</p>
+    <p class="analogy">Giống bác sĩ: nghe triệu chứng, tìm nguyên nhân, rồi mới kê đơn. Khách xin “thêm công cụ” là đang tự kê đơn.</p>
+
+    <h2>Năm khoảng trống</h2>
+    <section class="gap" id="gap-1">
+      <h3><span class="gap-no">1</span>Chiến lược chưa rõ <small>Strategic clarity</small></h3>
+      <p>Mở cho tất cả cùng lúc, ai cũng dùng một chút, không nơi nào thay đổi hẳn.</p>
+      <dl>
+        <dt>Khách hay nói</dt><dd>“Công ty mua cho mọi người rồi, mỗi phòng tự tìm cách dùng.”</dd>
+        <dt>FDE làm gì</dt><dd>Chọn một vài quy trình có giá trị cao để làm trước, ví dụ hiện đại hóa hệ thống cũ, viết test, rút ngắn thời gian review code.</dd>
+        <dt>Câu nên hỏi</dt><dd>Nếu chỉ được cải thiện một quy trình trong quý này, anh chị chọn cái nào?</dd>
+      </dl>
+      <label class="done-flag"><input type="checkbox" data-track="gap-1"> Đã hiểu</label>
+    </section>
+    <section class="gap" id="gap-2">
+      <h3><span class="gap-no">2</span>Mức chấp nhận rủi ro <small>Risk appetite</small></h3>
+      <p>Mọi thứ chịu cùng một mức kiểm soát. Việc mua sắm bị kẹt, hoặc nhân viên lén dùng công cụ ngoài, và điều đó còn rủi ro hơn.</p>
+      <dl>
+        <dt>Khách hay nói</dt><dd>“Thử trên dữ liệu giả cũng phải duyệt y như hệ thống thật.”</dd>
+        <dt>FDE làm gì</dt><dd>Chia rủi ro theo từng trường hợp sử dụng: môi trường thử nghiệm nhẹ hơn, hệ thống thật có dữ liệu nhạy cảm thì chặt hơn.</dd>
+        <dt>Câu nên hỏi</dt><dd>Thử nghiệm và hệ thống thật đang đi chung một quy trình duyệt không?</dd>
+      </dl>
+      <label class="done-flag"><input type="checkbox" data-track="gap-2"> Đã hiểu</label>
+    </section>
+    <section class="gap" id="gap-3">
+      <h3><span class="gap-no">3</span>Quản trị và kiểm soát <small>Governance & controls</small></h3>
+      <p>Có văn bản chính sách nhưng hệ thống chưa thực thi được nó.</p>
+      <dl>
+        <dt>Khách hay nói</dt><dd>“Quy định thì có, còn ai đã dùng gì tuần trước thì phải hỏi lại.”</dd>
+        <dt>FDE làm gì</dt><dd>Bật kiểm soát chạy thật: đăng nhập một lần (SSO), tự động cấp và thu hồi tài khoản (SCIM), giới hạn model và chi tiêu, đẩy nhật ký về hệ thống giám sát an ninh (SIEM).</dd>
+        <dt>Câu nên hỏi</dt><dd>Anh chị mở giúp tôi nhật ký sử dụng của tuần trước được không?</dd>
+      </dl>
+      <label class="done-flag"><input type="checkbox" data-track="gap-3"> Đã hiểu</label>
+    </section>
+    <section class="gap" id="gap-4">
+      <h3><span class="gap-no">4</span>Đo lường <small>Measurement</small></h3>
+      <p>Lấy số tài khoản hoặc cảm giác làm bằng chứng cho hiệu quả.</p>
+      <dl>
+        <dt>Khách hay nói</dt><dd>“Mọi người khen lắm, hơn 90% đã kích hoạt.”</dd>
+        <dt>FDE làm gì</dt><dd>Nối ba tầng: tín hiệu sử dụng → chỉ số kỹ thuật → kết quả kinh doanh.</dd>
+        <dt>Câu nên hỏi</dt><dd>Con số nào của công ty sẽ khác đi nếu dự án thành công?</dd>
+      </dl>
+      <label class="done-flag"><input type="checkbox" data-track="gap-4"> Đã hiểu</label>
+    </section>
+    <section class="gap" id="gap-5">
+      <h3><span class="gap-no">5</span>Thay đổi cách vận hành <small>Operating-model change</small></h3>
+      <p>Gắn AI vào quy trình cũ, nên chỗ tắc chỉ chuyển sang khâu sau.</p>
+      <dl>
+        <dt>Khách hay nói</dt><dd>“Khâu đầu nhanh gấp đôi, mà khách vẫn chờ lâu như cũ.”</dd>
+        <dt>FDE làm gì</dt><dd>Thiết kế lại cả quy trình: AI lo phần tạo ra và việc lặp lại, con người dồn sức cho kiến trúc và phán đoán.</dd>
+        <dt>Câu nên hỏi</dt><dd>Từ khi khâu này nhanh lên, việc đang dồn ở đâu?</dd>
+      </dl>
+      <label class="done-flag"><input type="checkbox" data-track="gap-5"> Đã hiểu</label>
+    </section>
+
+    <h2>Hai cặp dễ nhầm</h2>
+    <table>
+      <tr><th>Cặp</th><th>Cách phân biệt</th></tr>
+      <tr><td>Rủi ro và quản trị</td><td>Rủi ro hỏi <b>“cần chặt tới mức nào?”</b>. Quản trị hỏi <b>“mức chặt đó đã chạy thật chưa?”</b></td></tr>
+      <tr><td>Chiến lược và đo lường</td><td>Chiến lược hỏi <b>“làm ở đâu trước?”</b>. Đo lường hỏi <b>“làm rồi thì khác đi bao nhiêu?”</b></td></tr>
+    </table>
+
+    <h2>Thang đo ba tầng</h2>
+    <div class="ladder">
+      <div><b>1. Sử dụng</b><span>Bao nhiêu người dùng, dùng thường xuyên không</span></div>
+      <div><b>2. Kỹ thuật</b><span>Thời gian từ ý tưởng tới khi phát hành, tỷ lệ lỗi, thời gian review</span></div>
+      <div><b>3. Kinh doanh</b><span>Chi phí, doanh thu, thời gian phục vụ khách</span></div>
+    </div>
+    <div class="callout warn"><strong>Bẫy hay gặp</strong>Dừng ở tầng 1. Nhiều người dùng chỉ cho biết công cụ được mở ra, chưa cho biết nó có ích.</div>
+  </article>
+</main>
+<script src="../data/catalog.js?v=20261228a"></script>
+<script src="../assets/app.js?v=20261228a"></script>
+</body>
+</html>
